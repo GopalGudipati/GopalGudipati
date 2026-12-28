@@ -2,14 +2,15 @@ name: Generate GitHub stats card
 
 on:
   schedule:
-    - cron: "23 0 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
   push:
     branches:
       - main
-    paths:
-      - scripts/generate_stats.py
-      - .github/workflows/stats.yml
+
+concurrency:
+  group: stats-card
+  cancel-in-progress: true
 
 permissions:
   contents: write

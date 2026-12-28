@@ -121,7 +121,7 @@ def main():
             f'{escape(name)} <tspan fill="{MUTED}">{pct}%</tspan></text>'
         )
 
-    parts.append(f'<text x="354" y="232" font-family="{FONT}" font-size="10.5" fill="{MUTED}">Generated daily by GitHub Actions</text>')
+    parts.append(f'<text x="354" y="232" font-family="{FONT}" font-size="10.5" fill="{MUTED}">Auto-refreshed by GitHub Actions</text>')
     parts.append("</svg>")
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
