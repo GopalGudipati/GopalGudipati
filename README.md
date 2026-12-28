@@ -35,29 +35,29 @@ Backend Developer with an M.Tech in Computer Science, currently a Software Devel
 ### 01 · Cyber-Heist: Server-Authoritative Multiplayer Puzzle Game
 A cyberpunk browser game where puzzles are generated server-side and answers are never stored or sent, they are re-derived from a seed. JWT auth with rotating refresh cookies, progression, boss encounters, WebSocket duels and weekly tournaments.
 `Java` `Spring Boot` `React 19` `PostgreSQL` `Flyway` `WebSockets`
-[Live Demo](https://cyber-heist-nine.vercel.app) · [Code](https://github.com/GOPAL715/Cyber-Heist) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=cyber-heist) · [Deep Dive](https://gopal-gudipati-portfolio.vercel.app/writing-puzzle-engine.html) · [Play the teaser](https://gopal-gudipati-portfolio.vercel.app/#play)
+[Live Demo](https://cyber-heist-nine.vercel.app) · [Code](https://github.com/GopalGudipati/Cyber-Heist) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=cyber-heist) · [Deep Dive](https://gopal-gudipati-portfolio.vercel.app/writing-puzzle-engine.html) · [Play the teaser](https://gopal-gudipati-portfolio.vercel.app/#play)
 
 ### 02 · StayNest: Full-Stack Property Rental Platform
 Airbnb-style rental platform with separate customer and admin/host applications. Role-based workflows for Guests, Hosts, Property Managers and Admins, secured with JWT and Spring Security.
 `Java 25` `Spring Boot 4` `React 19` `PostgreSQL` `Liquibase` `Docker Compose`
-[Live Demo](https://stay-nest-delta.vercel.app) · [Code](https://github.com/GOPAL715/Stay-Nest) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=staynest)
+[Live Demo](https://stay-nest-delta.vercel.app) · [Code](https://github.com/GopalGudipati/Stay-Nest) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=staynest)
 
 ### 03 · Smart Todo: Production Task Management App
 Task platform with recurring tasks, sharing, calendar and timezone-aware analytics. Reminders fire server-side every minute via a pg_cron scheduler (in-app, email, optional Web Push), backed by Supabase PostgreSQL with row-level security and 628 automated tests.
 `React 18` `TypeScript` `Supabase` `PostgreSQL` `PWA` `Vitest`
-[Live Demo](https://smart-todo-murex.vercel.app) · [Code](https://github.com/GOPAL715/Smart-Todo) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=smart-todo) · [Deep Dive](https://gopal-gudipati-portfolio.vercel.app/writing-db-scheduler.html)
+[Live Demo](https://smart-todo-murex.vercel.app) · [Code](https://github.com/GopalGudipati/Smart-Todo) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=smart-todo) · [Deep Dive](https://gopal-gudipati-portfolio.vercel.app/writing-db-scheduler.html)
 
 ### 04 · AI FitTrack: Fitness & Nutrition Platform
 Set-level workout and item-level nutrition tracking with an AI photo food scanner, a backend-only AI Coach, Fitbit sync and JWT auth.
 `React` `TypeScript` `Spring Boot` `PostgreSQL` `Flyway` `PWA`
-[Live Demo](https://fitness-tracker-sepia-nine.vercel.app) · [Code](https://github.com/GOPAL715/Fitness-Tracker) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=fittrack)
+[Live Demo](https://fitness-tracker-sepia-nine.vercel.app) · [Code](https://github.com/GopalGudipati/Fitness-Tracker) · [Case Study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=fittrack)
 
 ### 05 · Smart Air Pollution Detector
 Flask web app predicting air-pollution levels with machine learning. Logistic Regression, Random Forest, Decision Tree and CatBoost compared after preprocessing, outlier handling and feature selection, achieving 92%+ accuracy.
 `Python` `Flask` `scikit-learn` `CatBoost` `Pandas`
-[Live Demo](https://smart-air-pollution-detection.onrender.com) · [Code](https://github.com/GOPAL715/M.Tech-Project)
+[Live Demo](https://smart-air-pollution-detection.onrender.com) · [Code](https://github.com/GopalGudipati/Smart-Air-Pollution-Detection-using-Machine-Learning)
 
-More: [Library Management System](https://github.com/GOPAL715/Library-Management-System) (Spring Cloud microservices with Eureka and an API gateway) · [This portfolio](https://github.com/GOPAL715/portfolio)
+More: [Library Management System](https://github.com/GopalGudipati/Library-Management-System) (Spring Cloud microservices with Eureka and an API gateway) · [This portfolio](https://github.com/GopalGudipati/portfolio)
 
 ## How I build
 
@@ -100,7 +100,7 @@ More: [Library Management System](https://github.com/GOPAL715/Library-Management
 
 <div align="center">
   <a href="https://gopal-gudipati-portfolio.vercel.app/">
-    <img alt="Gopal Gudipati's GitHub statistics and top languages, generated daily by GitHub Actions" src="https://raw.githubusercontent.com/GOPAL715/GOPAL715/main/assets/stats.svg" />
+    <img alt="Gopal Gudipati's GitHub statistics and top languages, generated daily by GitHub Actions" src="https://raw.githubusercontent.com/GopalGudipati/GOPAL715/main/assets/stats.svg" />
   </a>
 </div>
 
@@ -109,7 +109,7 @@ More: [Library Management System](https://github.com/GOPAL715/Library-Management
 [![Email](https://img.shields.io/badge/Email-gopalgudipati8%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gopalgudipati8@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/v-s-s-s-gopal-gudipati/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-gopal--gudipati--portfolio.vercel.app-f0a13c?style=flat-square&logo=vercel&logoColor=white)](https://gopal-gudipati-portfolio.vercel.app/)
-[![GitHub followers](https://img.shields.io/github/followers/GOPAL715?style=flat-square&logo=github)](https://github.com/GOPAL715?tab=followers)
+[![GitHub followers](https://img.shields.io/github/followers/GopalGudipati?style=flat-square&logo=github)](https://github.com/GopalGudipati?tab=followers)
 
 ---
 
