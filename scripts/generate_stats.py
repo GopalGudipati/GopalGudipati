@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-USER = os.environ.get("GH_USER", "GOPAL715")
+USER = os.environ.get("GH_USER", "GopalGudipati")
 OUT = Path(__file__).resolve().parent.parent / "assets" / "stats.svg"
 
 BG = "#0c0f0e"

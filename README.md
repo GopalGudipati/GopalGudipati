@@ -100,7 +100,7 @@ More: [Library Management System](https://github.com/GopalGudipati/Library-Manag
 
 <div align="center">
   <a href="https://gopal-gudipati-portfolio.vercel.app/">
-    <img alt="Gopal Gudipati's GitHub statistics and top languages, generated daily by GitHub Actions" src="https://raw.githubusercontent.com/GopalGudipati/GOPAL715/main/assets/stats.svg" />
+    <img alt="Gopal Gudipati's GitHub statistics and top languages, generated daily by GitHub Actions" src="https://raw.githubusercontent.com/GopalGudipati/GopalGudipati/main/assets/stats.svg" />
   </a>
 </div>
 
