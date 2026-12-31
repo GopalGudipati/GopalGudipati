@@ -4,7 +4,7 @@
 
 [![Software Developer working with Java, Spring Boot and React](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=21&color=168B80&center=true&vCenter=true&width=520&lines=Software+Developer;Java+%2B+Spring+Boot;REST+APIs+%2B+PostgreSQL;React+%2B+TypeScript)](https://gopal-gudipati-portfolio.vercel.app/)
 
-[![Open to work](https://img.shields.io/badge/Open_to_work-08765B?style=flat-square)](mailto:gopalgudipati8@gmail.com) **Backend and software developer roles** · Remote, hybrid or on-site
+<a href="mailto:gopalgudipati8@gmail.com"><img src="https://img.shields.io/badge/Open_to_work-08765B?style=flat-square" height="16" align="middle" alt="Open to work"></a> Backend &amp; software developer roles
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
