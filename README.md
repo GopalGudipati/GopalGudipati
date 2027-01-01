@@ -87,6 +87,16 @@ I compared logistic regression, random forest, decision tree and CatBoost models
 
 [Live Demo](https://smart-air-pollution-detection.onrender.com) · [Code](https://github.com/GopalGudipati/Smart-Air-Pollution-Detection-using-Machine-Learning)
 
+### 06 · NIFTY Intelligence · Market research
+
+> Research tooling for NIFTY 50, with data trust and validation treated as first-class work.
+
+I am co-developing a local-first market research and paper-trading app. It combines a React frontend with a Flask API and an Upstox integration. Simulated inputs are kept separate from real-market evidence; authorized candle ingestion and real-session validation remain open work.
+
+`Python` `Flask` `React` `TypeScript` `Upstox` `SQLite`
+
+[Code](https://github.com/GopalGudipati/Nifty-Intelligence)
+
 ## Engineering notes
 
 - [How the Cyber-Heist server checks an answer without storing it](https://gopal-gudipati-portfolio.vercel.app/writing-puzzle-engine.html)
