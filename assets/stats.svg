@@ -15,18 +15,18 @@
 <text x="354" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#3ec6a7">TOP LANGUAGES</text>
 <rect x="354" y="84" width="113" height="12" fill="#ed8b00"/>
 <rect x="467" y="84" width="88" height="12" fill="#3178c6"/>
-<rect x="555" y="84" width="51" height="12" fill="#3572a5"/>
-<rect x="606" y="84" width="22" height="12" fill="#e8d44d"/>
-<rect x="628" y="84" width="4" height="12" fill="#8b949e"/>
-<rect x="632" y="84" width="4" height="12" fill="#8b949e"/>
+<rect x="555" y="84" width="52" height="12" fill="#3572a5"/>
+<rect x="607" y="84" width="22" height="12" fill="#e8d44d"/>
+<rect x="629" y="84" width="4" height="12" fill="#8b949e"/>
+<rect x="633" y="84" width="3" height="12" fill="#8b949e"/>
 <circle cx="359" cy="120" r="5" fill="#ed8b00"/>
-<text x="370" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#ede9e2">Java <tspan fill="#a9a79f">38.1%</tspan></text>
+<text x="370" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#ede9e2">Java <tspan fill="#a9a79f">38.0%</tspan></text>
 <circle cx="359" cy="150" r="5" fill="#3178c6"/>
 <text x="370" y="154" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#ede9e2">TypeScript <tspan fill="#a9a79f">29.5%</tspan></text>
 <circle cx="359" cy="180" r="5" fill="#3572a5"/>
-<text x="370" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#ede9e2">Python <tspan fill="#a9a79f">17.3%</tspan></text>
+<text x="370" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#ede9e2">Python <tspan fill="#a9a79f">17.5%</tspan></text>
 <circle cx="507" cy="120" r="5" fill="#e8d44d"/>
-<text x="518" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#ede9e2">JavaScript <tspan fill="#a9a79f">7.4%</tspan></text>
+<text x="518" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#ede9e2">JavaScript <tspan fill="#a9a79f">7.3%</tspan></text>
 <circle cx="507" cy="150" r="5" fill="#8b949e"/>
 <text x="518" y="154" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#ede9e2">PowerShell <tspan fill="#a9a79f">1.3%</tspan></text>
 <circle cx="507" cy="180" r="5" fill="#8b949e"/>
